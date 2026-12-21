@@ -1,0 +1,61 @@
+@0    = ~Pierścień ochrony Aerie~
+@1    = ~Elfka Aerie stworzyła ten pierścień podczas nauki magii u czarodziejki Benthy. Przypomina zwykły pierścień ochronny, lecz dodatkowo zaklęto go tak, by chronił właściciela przed szkodliwą magią.
+
+PARAMETRY:
+
+Specjalne:
+– Klasa Pancerza: +1
+– Rzuty obronne: +1
+– Odporność na magię: +10%
+
+Waga: 0~
+@2    = ~Buty do chodzenia~
+@3    = ~Buty te stworzono do chodzenia i do tego właśnie służą. Są przy tym duże, a przynajmniej takie byłyby na kimś drobnym i niewysokim.
+
+PARAMETRY:
+
+Waga: 4~
+@4    = ~Aerie~
+@5    = ~AERIE zapytana o przeszłość milczy przez jakiś czas, pogrążona we wspomnieniach. Urodziła się wśród avarielów, skrzydlatych elfów, ale za młodu została pochwycona przez łowców niewolników. Wzdryga się na myśl o pierwszych latach spędzonych w cyrku. Była wystawiana na pokaz w ciasnej klatce, gdzie z braku ruchu zaczęły zanikać jej skrzydła. Dostała zakażenia... a pewnego wieczoru wyciągnęli ją z klatki i brutalnie odcięli skrzydła, aby ocalić życie. Przestała być potrzebna w cyrku i z pewnością by umarła, gdyby nie dobroć Quayle'a. Wyleczył ją i dał powód do życia. Z wdzięczności za jego dobroć, Aerie postanowiła oddawać cześć gnomiemu bogowi – Baervanowi Dzikiemu Wędrowcowi. Mówi o Baervanie z uczuciem, a jednak wciąż czci Aerdrie Faenya i podchodzi do życia poza cyrkiem z mieszaniną niewinności, zaciekawienia i wrodzonej chęci zwalczania niesprawiedliwości.~
+@6    = ~Ashur~
+@7    = ~Kyte~
+@8    = ~Tello~
+
+@5000 = ~Aerie in BG1 mod do BG I EE~
+@5001 = ~Robiłam co... co w mojej mocy, panie.~ [B2#Aeri7]
+@5002 = ~To znacznie bardziej ekscytujące niż jakikolwiek cyrk!~ [B2#Aeriy]
+
+@5004 = ~Chcesz... chcesz, żebym przewodziła? Zrobię... co w mojej mocy...~ [B2#Aerib]
+@5005 = ~Aach, tak mnie bolą nogi... Nigdy w życiu tyle nie chodziłam! Proszę, czy... czy moglibyśmy teraz odpocząć?~ [B2#Aeric]
+@5006 = ~Nie myślałam, że będziemy spędzali tyle czasu w jednym miejscu...~ [B2#Aerid]
+@5007 = ~Ja... nie dam skrzywdzić moich przyjaciół!~ [B2#Aeria]
+@5008 = ~Zrobię ci krzywdę, jeśli będę musiała!~ [B2#Aeri8]
+@5009 = ~Aj!~ [B2#Aeril]
+@5010 = ~~ [B2#Aerim]
+@5011 = ~Po... potrzebuję leczenia... och, to tak bardzo boli!~ [B2#Aerie]
+@5012 = ~*wzdycha* Nie potrafię zapomnieć widoku lasów północy z lotu ptaka. Są... są takie majestatyczne!~ [B2#Aerin]
+@5013 = ~Gdy... gdy byłam w cyrku, nigdy nie widziałam miast z bliska. Czy we wszystkich jest tyle ludzi?~ [B2#Aerio]
+@5014 = ~Oooch... Nasz lud zna takie opowieści. Ale przebywanie pod ziemią nie pasuje do avariel...~ [B2#Aerip]
+@5015 = ~Moja... moja mama opowiadała mi często historie o potworach, które pojawiają się nocą. Ale... och, pewnie uznasz mnie za głupią...~ [B2#Aerir]
+@5016 = ~Tak?~ [B2#Aerif]
+@5017 = ~Będę się starała ze wszystkich sił.~ [B2#Aerig]
+@5018 = ~Co mogę zrobić?~ [B2#Aerih]
+@5019 = ~Mmm?~ [B2#Aerix]
+@5020 = ~Potrzebujesz czegoś?~ [B2#Aeri0]
+@5021 = ~Jestem szybsza niż Chiktikka Szybkołapy!~ [B2#Aerii]
+@5022 = ~Zrobię to.~ [B2#Aerij]
+@5023 = ~Na Baervana, tak się stanie.~ [B2#Aerik]
+@5024 = ~Czy muszę?~ [B2#Aeri_]
+@5025 = ~Skoro... skoro wiesz, co robisz...~ [B2#Aeriu]
+@5026 = ~*wzdycha*~ [B2#Aeriv]
+@5027 = ~Och jej!~ [B2#Aeriz]
+@5028 = ~OCH!~ [B2#Aeri1]
+@5029 = ~Moja broń nie działa!~ [B2#Aeri2]
+@5030 = ~Nie uniosę nic więcej. Wybacz, upuściłam coś.~ [B2#Aeri3]
+@5031 = ~Dobrze.~ [B2#Aeris]
+@5032 = ~Zrobię co w mojej mocy.~ [B2#Aerit]
+@5033 = ~AAAA! POMOCY! BŁAGAM, POMÓŻCIE MI!~ [B2Aeri95]
+
+@6000 = ~Mod Aerie in BG1 wymaga instalacji na BG I EE lub EET.~
+@6001 = ~Przed instalacją modów w tej grze wymagane jest użycie Modmerge lub DLC Merger autorstwa Argenta.~
+@6002 = ~Aerie in BG1: Jaśniejsza wersja portretu Aerie (w EET zmieni to również jej portret w BG II)~
